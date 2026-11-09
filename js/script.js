@@ -102,24 +102,24 @@ const MESES = [
     headline: "Lo que no se compra con nada",
     diary: "Octavo mes: nuestro primer mesario juntos",
     caption1: "cena",
-    caption2: "especial",
+    caption2: "la flor mas bonita",
     spotifyEmbed: `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6WBkUQoNie4RIY1cFaqUnP?utm_source=generator&si=4100d3c7a0ce4435" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
   },
   {
     eyebrow: "Mes IX",
     headline: "Te extraño tanto",
     diary: "Noveno mes: No solo te amo mañana, te elijo hoy y te volvere a elegir cada segundo del resto de mi vida",
-    caption1: "hermosa",
-    caption2: "complicidad y alegria",
+    caption1: "Hermosa",
+    caption2: "Complicidad y alegria",
     spotifyEmbed: `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6dlZryuz7NIz20faRoZV4k?utm_source=generator&si=de1990589060464f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
   },
   {
     eyebrow: "Mes X",
-    headline: "Diez",
-    diary: "Décimo mes:........",
-    caption1: "casi un año",
-    caption2: "nosotros",
-    spotifyEmbed: ""
+    headline: "Contando las semanas para vernos",
+    diary: "Décimo mes:que nunca se te olvide que eres un reflejo del rojizo del cielo que siempre admiro en el atardecer",
+    caption1: "Aventura urbana",
+    caption2: "Selfie en el ascensor",
+    spotifyEmbed: `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5B579RUazOpBcuxjTZWnMs?utm_source=generator&si=289a5b4a93b440e5" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
   },
   {
     eyebrow: "Mes XI",
