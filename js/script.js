@@ -123,11 +123,11 @@ const MESES = [
   },
   {
     eyebrow: "Mes XI",
-    headline: "Once",
-    diary: "Onceavo mes: .....",
-    caption1: "cerca",
-    caption2: "más",
-    spotifyEmbed: ""
+    headline: "Casi un año",
+    diary: "Onceavo mes: Solo espero que llegue el momento de abrazarte otra vez",
+    caption1: "osos viajeros",
+    caption2: "selfie de osos",
+    spotifyEmbed: `<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/71d3PAZh1NiepBoyNJN9ZT?utm_source=generator&si=ba836acfdbc04f8c" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`
   },
   {
     eyebrow: "Mes XII",
